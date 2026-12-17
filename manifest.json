@@ -1,0 +1,7 @@
+{
+  "version": "3",
+  "files": [
+    {"path": "data/test1.bin", "sha256": "6f7ae34e5f427038616e6a0d5bb6dc8caf32990629192a82e532e0b8095f7408", "size": 29},
+    {"path": "data/test2.bin", "sha256": "050ba1b0f1316caf66f0dfb4d1aeabd670899a4011327883d02cb0dff0c5b765", "size": 15728640}
+  ]
+}
